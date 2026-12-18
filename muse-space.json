@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "规则设定阅读器",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "阅读",
+    "设定",
+    "词典"
+  ],
+  "summary": "章节阅读、术语词典链接与书签进度",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

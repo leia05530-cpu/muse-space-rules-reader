@@ -1,0 +1,8 @@
+{
+  "description": "规则设定阅读：章节重组、术语链接词典、书签进度。",
+  "entry": "client/dist/index.html",
+  "name": "规则设定阅读器",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "rules-reader"
+}
